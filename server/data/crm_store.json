@@ -1,0 +1,178 @@
+{
+  "users": [
+    {
+      "_id": "user_admin_default",
+      "name": "Admin User",
+      "email": "admin@crm.com",
+      "password": "$2a$10$JZgGpX8xycimvoXmn8Zr/ezCS.sDkfxbx6Q/6VALQ75AuhvHitWO.",
+      "role": "admin",
+      "createdAt": "2026-07-20T16:30:09.239Z"
+    }
+  ],
+  "leads": [
+    {
+      "_id": "lead_1784565039123",
+      "name": "Alex Rivers",
+      "email": "alex@rivers.com",
+      "phone": "+1 555-123-4567",
+      "company": "Rivers Corp",
+      "source": "Website",
+      "status": "Converted",
+      "value": 9500,
+      "notes": [
+        {
+          "_id": "note_1784565051818",
+          "text": "Initial intro call scheduled for tomorrow morning.",
+          "type": "Call",
+          "createdByName": "Admin User",
+          "createdAt": "2026-07-20T16:30:51.818Z",
+          "followUpDate": "2026-07-21"
+        },
+        {
+          "_id": "note_1784565063738",
+          "text": "Status updated to \"Converted\"",
+          "type": "General",
+          "createdByName": "Admin User",
+          "createdAt": "2026-07-20T16:31:03.738Z",
+          "followUpDate": null
+        }
+      ],
+      "createdBy": "user_admin_default",
+      "createdAt": "2026-07-20T16:30:39.123Z",
+      "updatedAt": "2026-07-20T16:31:03.738Z"
+    },
+    {
+      "_id": "lead_1",
+      "name": "Sarah Jenkins",
+      "email": "sarah.jenkins@techpulse.io",
+      "phone": "+1 (555) 234-5678",
+      "company": "TechPulse Solutions",
+      "source": "Website",
+      "status": "New",
+      "value": 12500,
+      "notes": [
+        {
+          "_id": "note_101",
+          "text": "Initial inquiry regarding enterprise cloud migration package.",
+          "type": "Email",
+          "createdByName": "Admin",
+          "createdAt": "2026-06-10T10:30:00.000Z",
+          "followUpDate": null
+        },
+        {
+          "_id": "note_102",
+          "text": "Demo call completed. Client requested proposal for 50 user licenses.",
+          "type": "Call",
+          "createdByName": "Admin",
+          "createdAt": "2026-06-15T14:00:00.000Z",
+          "followUpDate": "2026-06-20"
+        },
+        {
+          "_id": "note_103",
+          "text": "Contract signed! Onboarding scheduled for next week.",
+          "type": "Meeting",
+          "createdByName": "Admin",
+          "createdAt": "2026-06-25T11:15:00.000Z",
+          "followUpDate": null
+        },
+        {
+          "_id": "note_1784567332344",
+          "text": "Status updated to \"New\"",
+          "type": "General",
+          "createdByName": "Admin User",
+          "createdAt": "2026-07-20T17:08:52.344Z",
+          "followUpDate": null
+        }
+      ],
+      "createdAt": "2026-06-08T09:00:00.000Z",
+      "updatedAt": "2026-07-20T17:08:52.344Z"
+    },
+    {
+      "_id": "lead_2",
+      "name": "David Miller",
+      "email": "david@apexsystems.com",
+      "phone": "+1 (555) 876-5432",
+      "company": "Apex Systems",
+      "source": "Referral",
+      "status": "In Discussion",
+      "value": 8400,
+      "notes": [
+        {
+          "_id": "note_201",
+          "text": "Referred by Michael Scott. Interested in CRM integration module.",
+          "type": "Call",
+          "createdByName": "Admin",
+          "createdAt": "2026-07-01T16:20:00.000Z",
+          "followUpDate": "2026-07-05"
+        },
+        {
+          "_id": "note_202",
+          "text": "Sent custom pricing sheet. Waiting for executive approval.",
+          "type": "Email",
+          "createdByName": "Admin",
+          "createdAt": "2026-07-06T09:45:00.000Z",
+          "followUpDate": "2026-07-22"
+        }
+      ],
+      "createdAt": "2026-07-01T15:00:00.000Z",
+      "updatedAt": "2026-07-06T09:45:00.000Z"
+    },
+    {
+      "_id": "lead_3",
+      "name": "Elena Rostova",
+      "email": "elena@innovatelabs.co",
+      "phone": "+1 (555) 345-6789",
+      "company": "Innovate Labs",
+      "source": "Social Media",
+      "status": "Contacted",
+      "value": 4500,
+      "notes": [
+        {
+          "_id": "note_301",
+          "text": "Reached out via LinkedIn message regarding SaaS automation software.",
+          "type": "Social",
+          "createdByName": "Admin",
+          "createdAt": "2026-07-12T11:00:00.000Z",
+          "followUpDate": "2026-07-21"
+        }
+      ],
+      "createdAt": "2026-07-12T10:30:00.000Z",
+      "updatedAt": "2026-07-12T11:00:00.000Z"
+    },
+    {
+      "_id": "lead_4",
+      "name": "Marcus Vance",
+      "email": "marcus.vance@vancecap.com",
+      "phone": "+1 (555) 901-2345",
+      "company": "Vance Capital",
+      "source": "Event",
+      "status": "New",
+      "value": 15000,
+      "notes": [],
+      "createdAt": "2026-07-18T14:20:00.000Z",
+      "updatedAt": "2026-07-18T14:20:00.000Z"
+    },
+    {
+      "_id": "lead_5",
+      "name": "Sophia Chen",
+      "email": "sophia@nexusdesign.org",
+      "phone": "+1 (555) 456-7890",
+      "company": "Nexus Design Group",
+      "source": "Cold Email",
+      "status": "Lost",
+      "value": 3200,
+      "notes": [
+        {
+          "_id": "note_501",
+          "text": "Client decided to postpone software acquisition until Q4.",
+          "type": "Task",
+          "createdByName": "Admin",
+          "createdAt": "2026-07-05T13:00:00.000Z",
+          "followUpDate": "2026-10-01"
+        }
+      ],
+      "createdAt": "2026-06-20T08:15:00.000Z",
+      "updatedAt": "2026-07-05T13:00:00.000Z"
+    }
+  ]
+}

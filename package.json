@@ -1,0 +1,29 @@
+{
+  "name": "future_fs_02_crm",
+  "version": "1.0.0",
+  "description": "Client Lead Management System (Mini CRM) - Full Stack Application",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "server": "node server/server.js",
+    "client": "npm --prefix client run dev",
+    "client:build": "npm --prefix client run build",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "seed": "node server/utils/seedData.js",
+    "deploy": "npm run client:build && npx gh-pages -d client/dist"
+  },
+  "keywords": [
+    "crm",
+    "lead-management",
+    "react",
+    "express",
+    "mongodb",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
